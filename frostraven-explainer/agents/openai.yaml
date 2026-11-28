@@ -1,0 +1,4 @@
+interface:
+  display_name: "FrostRaven 原理图解"
+  short_description: "把文章中的结构、部件和运行过程做成一张可探索的博客原理图"
+  default_prompt: "使用 $frostraven-explainer，把这段文章里最需要图解的原理做成互动组件，并给出插入位置和图注。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "FrostRaven 纸页图解"
+  short_description: "文章纸页信息图与自写提示词作画，保留首页小猫和乌鸦的角色特征"
+  default_prompt: "使用 $frostraven-article-illustrator，按我的文章或自写提示词生成适配网站的图片。"
