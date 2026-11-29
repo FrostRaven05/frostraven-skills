@@ -3,9 +3,7 @@
 FrostRaven 纸页图解融合并改写了以下项目的部分方法与结构：
 
 - **handraw-style**，作者 **yang0**：<https://github.com/yang0/handraw-style>。参考文章配图规划和信息图空间结构。下附原项目许可及署名要求。
-- **Ian Xiaohei Illustrations**，作者 **Ian**：<https://github.com/helloianneo>，<https://www.ianneo.xyz/opc>。参考认知锚点、克制手绘与动作隐喻；本技能采用首页小猫与乌鸦角色。下附原项目 MIT 许可。
-
-`assets/characters/home-cat.png` 来自用户的网站项目。`assets/references/paper-diagram-two-characters.png` 是本次对话的生成试稿，仅作风格和乌鸦参考；原始小猫身份参考优先。
+- **Ian Xiaohei Illustrations**，作者 **Ian**：<https://github.com/helloianneo>，<https://www.ianneo.xyz/opc>。参考认知锚点、克制手绘与具象隐喻方法；本技能去除角色 IP，聚焦概念与机制本身。下附原项目 MIT 许可。
 
 ---
 
